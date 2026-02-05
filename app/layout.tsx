@@ -3,7 +3,8 @@ import '@vercel/examples-ui/globals.css'
 import { ClientLayout } from './client-layout'
 
 export const metadata: Metadata = {
-  title: 'Redirect link examples',
+  title: 'Hochschul-SMD Redirection Service',
+  description: 'Nothing special to see here.'
 }
 
 export default function RootLayout({
